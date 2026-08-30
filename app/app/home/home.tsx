@@ -33,7 +33,16 @@ function MoonIcon() {
   );
 }
 
+function MenuIcon({ open }: { open: boolean }) {
+  return (
+    <svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round">
+      {open ? <path d="M6 6l12 12M18 6L6 18" /> : <path d="M4 7h16M4 12h16M4 17h16" />}
+    </svg>
+  );
+}
+
 function SiteHeader({ theme, onToggleTheme }: { theme: Theme; onToggleTheme: () => void }) {
+  const [menuOpen, setMenuOpen] = useState(false);
   return (
     <header className="site-header">
       <a className="brand" href="#">
@@ -55,7 +64,21 @@ function SiteHeader({ theme, onToggleTheme }: { theme: Theme; onToggleTheme: () 
         <button className="theme-toggle" type="button" onClick={onToggleTheme} aria-label="Toggle theme">
           {theme === "dark" ? <MoonIcon /> : <SunIcon />}
         </button>
+        <button className="menu-toggle" type="button" onClick={() => setMenuOpen(o => !o)} aria-label="Menu">
+          <MenuIcon open={menuOpen} />
+        </button>
       </div>
+      {menuOpen && (
+        <div className="mobile-menu" onClick={() => setMenuOpen(false)}>
+          <a className="active" href="#">Product</a>
+          <a href="#">Solutions</a>
+          <a href="#">Research</a>
+          <a href="#">Methodology</a>
+          <a href="#">Pricing</a>
+          <a href="#">Book a pilot</a>
+          <a className="menu-login" href="#">Log in</a>
+        </div>
+      )}
     </header>
   );
 }
