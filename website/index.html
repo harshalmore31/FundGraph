@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FundGraph — source-backed fund-market intelligence</title>
+<script>try{var t=localStorage.getItem("fg-theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="mock.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js" defer></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js" defer></script>
+<script src="main.js" defer></script>
+<script src="motion.js" defer></script>
+</head>
+<body>
+<div class="page">
+  <header class="site-header">
+    <a class="brand" href="#">
+      <span class="brand-mark"></span>
+      <span class="brand-name">FUNDGRAPH</span>
+    </a>
+    <nav class="site-nav">
+      <a class="active" href="#">Product</a>
+      <a href="#">Solutions</a>
+      <a href="#">Research</a>
+      <a href="#">Methodology</a>
+      <a href="#">Pricing</a>
+    </nav>
+    <div class="header-actions">
+      <a class="header-link" href="#">Book a pilot</a>
+      <span class="header-divider"></span>
+      <a class="btn btn-sm btn-ghost" href="#">Log in</a>
+      <a class="btn btn-sm btn-solid" href="#">Sign up</a>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="hero-copy">
+      <div class="eyebrow">SOURCE-BACKED FUND-MARKET INTELLIGENCE</div>
+      <h1>FundGraph is intelligence for the teams that win fund-services mandates. <span class="dim">Know which account changed, what the evidence says, and which one deserves investigation now.</span></h1>
+      <div class="hero-ctas">
+        <a class="btn btn-lg btn-solid" href="#">Book an 8-week pilot</a>
+        <a class="btn btn-lg btn-ghost" href="#">See a live signal</a>
+      </div>
+      <div class="hero-sources">
+        <span class="label">Built on</span>
+        <span class="badge">Form ADV</span>
+        <span class="badge">IAPD</span>
+        <span class="badge">EDGAR Form D</span>
+        <span class="badge">Form ADV-W</span>
+        <span class="badge">FCA Register</span>
+      </div>
+    </div>
+    <div class="hero-panel">
+      <div class="panel-head">
+        <span class="title">The monitored universe</span>
+        <span class="meta">US · Aug 2026</span>
+      </div>
+      <div class="market-grid"></div>
+      <div class="market-legend">
+        <div class="cell">
+          <div class="legend-key"><span class="swatch swatch-none"></span><span class="k">Advisers and funds on the register</span></div>
+          <div class="legend-v">22,932</div>
+          <div class="legend-n">RIAs and ERAs, US, Dec 2025</div>
+        </div>
+        <div class="cell">
+          <div class="legend-key"><span class="swatch swatch-book"></span><span class="k">In your monitored book</span></div>
+          <div class="legend-v">612</div>
+          <div class="legend-n">US private credit prospects</div>
+        </div>
+        <div class="cell">
+          <div class="legend-key"><span class="swatch swatch-changed"></span><span class="k">Changed this week</span></div>
+          <div class="legend-v">18</div>
+          <div class="legend-n">verified, evidence attached</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section showcase">
+    <div class="showcase-head">
+      <h2>One workspace for the whole coverage team. <span class="dim">Verified changes grouped by the day we observed them, with the evidence and the account brief one click away.</span></h2>
+    </div>
+    <div class="window-wrap">
+      <div class="window">
+        <div class="window-bar">
+          <div class="window-dots"><span></span><span></span><span></span></div>
+          <span class="window-url">app.fundgraph.io/signals</span>
+        </div>
+        <div class="app">
+          <div class="app-side">
+            <div class="app-brand">
+              <span class="brand-mark sm"></span>
+              <span class="name">FundGraph</span>
+              <span class="kbd">&#8984;K</span>
+            </div>
+            <div class="app-nav"></div>
+            <div class="app-user">
+              <span class="avatar">DO</span>
+              <div>
+                <div class="name">Dara Okafor</div>
+                <div class="sub">Pilot · week 6 of 8</div>
+              </div>
+            </div>
+          </div>
+          <div class="app-main">
+            <div class="app-toolbar">
+              <span class="title">Signal Feed</span>
+              <span class="range">week of 24–30 Aug</span>
+              <span class="export">Export weekly digest</span>
+            </div>
+            <div class="app-stats">
+              <div class="stat"><div class="stat-line"><span class="stat-v">18</span><span class="stat-k">verified this week</span></div></div>
+              <div class="stat"><div class="stat-line"><span class="stat-v">11</span><span class="stat-k">high confidence</span></div></div>
+              <div class="stat"><div class="stat-line"><span class="stat-v am">3</span><span class="stat-k">held for review</span></div></div>
+              <div class="stat"><div class="stat-line"><span class="stat-v gr">4</span><span class="stat-k">accepted</span></div></div>
+            </div>
+            <div class="app-chips">
+              <span class="chip on">All signals<span class="n">18</span></span>
+              <span class="chip">New offering<span class="n">5</span></span>
+              <span class="chip">Fund movement<span class="n">4</span></span>
+              <span class="chip">Provider change<span class="n">5</span></span>
+              <span class="chip">Registration<span class="n">4</span></span>
+            </div>
+            <div class="feed-cols">
+              <span>Account and change</span><span>Signal</span><span>Source</span><span class="r">Match</span><span class="r">Observed</span>
+            </div>
+            <div class="feed"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pillars">
+    <div class="eyebrow">WHAT YOU ACTUALLY GET</div>
+    <h2>Three pillars of verified fund intelligence</h2>
+    <div class="pillar-grid">
+      <div class="pillar">
+        <div class="pillar-frame">
+          <div class="pillar-card">
+            <div class="pillar-card-head"><span class="t">Books</span><span class="m">6 active</span></div>
+            <div class="pillar-row"><span class="hue hue-bl"></span><span class="k">US private credit</span><span class="v">18</span></div>
+            <div class="pillar-row"><span class="hue hue-gr"></span><span class="k">Client coverage</span><span class="v">6</span></div>
+            <div class="pillar-row"><span class="hue hue-am"></span><span class="k">ERA watchlist</span><span class="v">9</span></div>
+            <div class="pillar-row"><span class="hue hue-vi"></span><span class="k">Competitor movement</span><span class="v">11</span></div>
+            <div class="pillar-row"><span class="hue hue-bl"></span><span class="k">Cayman launches</span><span class="v v-f3">4</span></div>
+          </div>
+        </div>
+        <div class="pillar-title"><span class="t">Monitored Books</span><span class="arrow">↗</span></div>
+        <div class="pillar-desc">Your prospect and client accounts, resolved to the register and watched continuously. Not a list you export once.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-frame">
+          <div class="pillar-card">
+            <div class="pillar-card-head"><span class="t">Evidence · Anvil Point</span><span class="m">match 0.94</span></div>
+            <div class="pillar-row"><span class="hue hue-vi"></span><span class="k">Field</span><span class="v">ADV 7.B.1</span></div>
+            <div class="pillar-row"><span class="hue hue-f3"></span><span class="k">Source published</span><span class="v">21 Aug</span></div>
+            <div class="pillar-row"><span class="hue hue-f3"></span><span class="k">Appears effective</span><span class="v">01 Jul</span></div>
+            <div class="pillar-row"><span class="hue hue-f3"></span><span class="k">First observed</span><span class="v">27 Aug</span></div>
+            <div class="pillar-row"><span class="hue hue-gr"></span><span class="k">Analyst review</span><span class="v v-gr">accepted</span></div>
+          </div>
+        </div>
+        <div class="pillar-title"><span class="t">Evidence Ledger</span><span class="arrow">↗</span></div>
+        <div class="pillar-desc">Every change carries its source, its before and after, three separate dates, and a confidence you can argue with.</div>
+      </div>
+      <div class="pillar">
+        <div class="pillar-frame">
+          <div class="pillar-card">
+            <div class="pillar-card-head"><span class="t">Fund Market Pulse</span><span class="m">Q3 2026</span></div>
+            <div class="pillar-row"><span class="hue hue-gr"></span><span class="k">Fund Formation</span><span class="v v-gr">142</span></div>
+            <div class="pillar-row"><span class="hue hue-am"></span><span class="k">Cross-Border Distribution</span><span class="v v-am">97</span></div>
+            <div class="pillar-row"><span class="hue hue-vi"></span><span class="k">Provider Share</span><span class="v">118</span></div>
+            <div class="pillar-row"><span class="hue hue-bl"></span><span class="k">Manager Expansion</span><span class="v">131</span></div>
+            <div class="pillar-row"><span class="hue hue-f3"></span><span class="k">Coverage note</span><span class="v v-f3">8.4% none</span></div>
+          </div>
+        </div>
+        <div class="pillar-title"><span class="t">Activity Indices</span><span class="arrow">↗</span></div>
+        <div class="pillar-desc">Published methodologies for formation, distribution, provider share and complexity — free, and defined in the open.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section nav-section">
+    <div class="nav-head">
+      <h2>Navigator is AI designed for fund-services teams. <span class="dim">Ask in plain language and get visible criteria, cited evidence, and a monitored book you keep — never an unsourced answer.</span></h2>
+    </div>
+    <div class="nav-stage-wrap">
+      <div class="nav-stage">
+        <div class="nav-window">
+          <div class="nav-side">
+            <div class="nav-side-brand"><span class="mark"></span><span class="name">FundGraph</span></div>
+            <div class="nav-side-item on"><span class="chat"></span>Navigator</div>
+            <div class="nav-side-item"><span class="sq"></span>Market Pulse</div>
+            <div class="nav-side-item"><span class="sq"></span>Signal Feed</div>
+            <div class="nav-side-item"><span class="sq"></span>Monitored Book</div>
+            <div class="nav-side-item"><span class="sq"></span>Methodology</div>
+          </div>
+          <div class="nav-main">
+            <div class="nav-main-head"><span class="t">Navigator</span><span class="m">ask across your book · answers cite sources</span></div>
+            <div class="nav-center">
+              <div class="nav-greet">Good afternoon, Dara.</div>
+              <div class="ask">
+                <div class="ask-ph">Ask about an account, a fund, a provider or a change…</div>
+                <div class="ask-bar">
+                  <span class="meta">Navigator</span>
+                  <span class="meta">Sources: 4</span>
+                  <span class="ask-send">↑</span>
+                </div>
+              </div>
+              <div class="prompts">
+                <span class="prompt">Which accounts changed administrator this quarter?</span>
+                <span class="prompt">Launches we saw before the ADV amendment</span>
+                <span class="prompt">Which clients added a jurisdiction?</span>
+              </div>
+              <div class="nav-cards">
+                <div class="nav-card"><div class="top"><span>This week in your book</span></div><div class="body"><div class="k">Digest</div><div class="d">18 verified signals, 11 high confidence.</div></div></div>
+                <div class="nav-card"><div class="top"><span>How evidence works</span></div><div class="body"><div class="k">Guide</div><div class="d">Three dates, before and after, confidence.</div></div></div>
+                <div class="nav-card"><div class="top"><span>Prompts for BD teams</span></div><div class="body"><div class="k">Guide</div><div class="d">Twelve questions that map to coverage work.</div></div></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section footer-nav">
+    <div class="footer-brand">
+      <div class="name">FUNDGRAPH</div>
+      <div class="blurb">A temporal, cross-register model of fund managers, funds, entities, providers and how they change.</div>
+      <div class="follow">Follow</div>
+      <div class="socials"><span>in</span><span>X</span><span>yt</span></div>
+    </div>
+    <div class="footer-col">
+      <div class="h">Product</div>
+      <a href="#">Signal Feed</a>
+      <a href="#">Opportunity Book</a>
+      <a href="#">Evidence Ledger</a>
+      <a href="#">Navigator</a>
+      <a href="#">Fund Market Pulse</a>
+    </div>
+    <div class="footer-col">
+      <div class="h">Solutions</div>
+      <a href="#">Fund administrators</a>
+      <a href="#">Third-party ManCos</a>
+      <a href="#">Client coverage</a>
+      <a href="#">Strategy &amp; data teams</a>
+    </div>
+    <div class="footer-col">
+      <div class="h">Data &amp; methods</div>
+      <a href="#">Source coverage</a>
+      <a href="#">Method versions</a>
+      <a href="#">Confidence model</a>
+      <a href="#">Review thresholds</a>
+      <a href="#">API documentation</a>
+    </div>
+    <div class="footer-col">
+      <div class="h">Company</div>
+      <a href="#">About</a>
+      <a href="#">Research</a>
+      <a href="#">Pilot programme</a>
+      <a href="#">Careers</a>
+      <a href="#">Contact</a>
+    </div>
+  </section>
+
+  <footer class="footer-bar">
+    <span>© 2026 FundGraph Intelligence Ltd</span>
+    <span class="legal">Not legal or investment advice · Not real-time · Coverage and cadence published per source</span>
+  </footer>
+
+  <button class="theme-toggle" type="button">DARK ⇄ LIGHT</button>
+</div>
+</body>
+</html>
